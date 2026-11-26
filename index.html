@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nara Campos · Governança de TI e ITSM</title>
+<meta name="description" content="Nara Campos, Analista de Governança de TI: ITSM e ITIL, gestão de incidentes críticos (P1/P2), gestão de mudanças (GMUD/RDM) e Command Center 24x7.">
+<meta property="og:title" content="Nara Campos · Governança de TI e ITSM">
+<meta property="og:description" content="Incidentes críticos, mudanças governadas e operação 24x7 em ambientes de missão crítica.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--page:#e6ebf2;--card:#f7f9fc;--panel:#eaf2fb;--fg:#14213d;--muted:#46536b;--line:#d5dde8;--accent:#1565c0;--accent-soft:#dbeafe;--mark:#00a6d6;--ink:#0b2545;--on-ink:#eaf2fb;--shadow:0 1px 2px rgba(11,37,69,.06),0 12px 40px rgba(11,37,69,.10);--display:"Archivo","Arial Narrow",system-ui,sans-serif;--body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--fg);font:17px/1.6 var(--body)}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.sheet{background:var(--card);border-radius:22px;box-shadow:var(--shadow);margin:20px auto;max-width:1120px;overflow:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 32px;flex-wrap:wrap}
+.logo{font:800 20px var(--display);color:var(--ink);text-decoration:none;letter-spacing:.5px}.logo span{color:var(--mark)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}nav ul a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px}nav ul a:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:40px 32px 56px}
+.tag{display:inline-block;background:var(--ink);color:var(--on-ink);font-size:13px;padding:4px 10px;border-radius:6px;margin-bottom:14px}
+h1{font:800 clamp(44px,7vw,72px)/1 var(--display);margin:0 0 16px;color:var(--ink)}
+.kicker{font:500 13px var(--mono);letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+.lead{font-size:19px;color:var(--muted);max-width:34em}
+.btn{display:inline-block;margin-top:22px;background:var(--ink);color:var(--on-ink);padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;letter-spacing:1px;font-size:14px;text-transform:uppercase}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.photo{position:relative;justify-self:center;width:min(300px,70vw);aspect-ratio:1}
+.photo::before{content:"";position:absolute;inset:-14px;border-radius:50%;background:var(--accent-soft)}
+.photo .ph{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:linear-gradient(135deg,#0b2545,#1565c0);display:grid;place-items:center;color:#fff;font:800 88px var(--display);border:6px solid var(--card)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;right:-6px;bottom:24px;background:var(--card);box-shadow:var(--shadow);border-radius:14px;padding:8px 14px;text-align:center}.badge b{display:block;font:800 26px var(--display);color:var(--accent)}.badge small{color:var(--muted);font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));background:var(--ink);color:var(--on-ink)}
+.stat{padding:26px 22px;border-right:1px solid rgba(255,255,255,.08)}.stat b{display:block;font:800 32px var(--display);color:#7dd3fc}.stat span{font-size:14px;opacity:.85}
+section{padding:56px 32px;border-top:1px solid var(--line)}
+h2{font:800 34px/1.1 var(--display);margin:0 0 8px;color:var(--ink)}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font:700 19px var(--display);margin:0 0 8px;color:var(--ink)}.card p{margin:0;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.chip{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:1px;background:var(--accent-soft);color:var(--accent);padding:3px 8px;border-radius:5px}
+.nums{display:flex;gap:24px;margin:14px 0}.nums b{display:block;font:800 26px var(--display);color:var(--accent)}.nums span{font-size:13px;color:var(--muted)}
+.case p+p{margin-top:8px}.case strong{color:var(--ink)}
+.flow{font:500 12px var(--mono);color:var(--muted);margin:10px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.flow i{font-style:normal;background:var(--panel);padding:3px 8px;border-radius:5px;color:var(--ink)}
+.readme{display:grid;grid-template-columns:1fr 1fr;gap:28px}.readme p{margin:0 0 14px}
+.principles{counter-reset:p}.principles .card h3::before{counter-increment:p;content:"0" counter(p);display:block;font:500 13px var(--mono);color:var(--mark);margin-bottom:6px}
+.stack h4{font:600 13px var(--mono);text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:15px}
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--accent-soft)}.timeline li{position:relative;padding:0 0 22px 22px}.timeline li::before{content:"";position:absolute;left:-8px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--accent)}.timeline b{color:var(--ink)}.timeline small{display:block;color:var(--muted);font:500 12px var(--mono)}
+.contact{background:var(--ink);color:var(--on-ink)}.contact h2{color:#fff}.contact .sub{color:#b8c7dc}
+.contact .grid .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}.contact .card small{font:500 12px var(--mono);letter-spacing:1.5px;color:#7dd3fc}.contact .card a,.contact .card p{color:#fff;font-weight:600;word-break:break-all;text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:18px}
+@media (max-width:760px){.hero,.readme{grid-template-columns:1fr}.hero{padding:24px 20px 40px}section{padding:40px 20px}nav{padding:18px 20px}.photo{order:-1;width:200px}.photo .ph{font-size:60px}.btn.ghost{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="sheet">
+<nav><a class="logo" href="#">N<span>/</span>C</a>
+<ul><li><a href="#atuacao">Atuação</a></li><li><a href="#experiencias">Experiências</a></li><li><a href="#trajetoria">Trajetória</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+<header class="hero">
+<div>
+<span class="tag">Prazer, sou a</span>
+<h1>Nara<br>Campos</h1>
+<p class="kicker">Governança de TI · ITSM · Incidentes críticos</p>
+<p class="lead">Garanto que ambientes de missão crítica mudem com segurança e voltem rápido quando algo para: governança de mudanças, gestão de incidentes P1/P2 e salas de crise em operações 24x7.</p>
+<a class="btn" href="#contato">Vamos conversar</a><a class="btn ghost" href="https://www.linkedin.com/in/nara-campos-ti/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<div class="photo"><div class="ph"><span>NC</span><img src="foto.jpg" alt="Foto de Nara Campos" onerror="this.remove()"></div><div class="badge"><b>15+</b><small>anos em TI</small></div></div>
+</header>
+<div class="stats">
+<div class="stat"><b>15+</b><span>anos em TI</span></div>
+<div class="stat"><b>600–800</b><span>RDMs por mês sob governança</span></div>
+<div class="stat"><b>600+</b><span>incidentes P1/P2 tratados</span></div>
+<div class="stat"><b>200+</b><span>war rooms conduzidas</span></div>
+<div class="stat"><b>24x7</b><span>ambientes bancários e críticos</span></div>
+<div class="stat"><b>30+</b><span>certificações e cursos</span></div>
+</div>
+<section id="atuacao">
+<h2>O que eu faço</h2><p class="sub">Processos ITIL aplicados no dia a dia da operação, não só no papel.</p>
+<div class="grid">
+<div class="card"><h3>Gestão de mudanças</h3><p>GMUD de ponta a ponta: validação de RDMs, análise de risco e impacto, CAB, evidências e conformidade.</p></div>
+<div class="card"><h3>Incidentes críticos</h3><p>Gestão de incidentes P1/P2 e salas de crise, com comunicação estruturada para TI, negócio e fornecedores.</p></div>
+<div class="card"><h3>Command Center 24x7</h3><p>Gestão de eventos e monitoramento com matriz de escalonamento, SLA, OLA e KPI.</p></div>
+<div class="card"><h3>Governança e compliance</h3><p>Indicadores, apoio a auditorias, padronização de processos, gestão de acessos e base de conhecimento.</p></div>
+</div>
+</section>
+<section class="readme">
+<div><h2>Sobre mim</h2></div>
+<div>
+<p>Estou em TI desde 2009. Comecei no suporte N1 e no Service Desk e fui assumindo responsabilidade sobre SLA, qualidade e governança dos chamados, até chegar ao monitoramento de ambientes críticos e à governança de TI.</p>
+<p>Nos últimos anos atuei em ambientes onde parar não é opção: birô de crédito, banco e uma das maiores empresas de software do Brasil. Meu trabalho é fazer a mudança passar pelo processo certo e, quando um incidente crítico acontece, reunir as pessoas certas e conduzir até o serviço voltar.</p>
+<p>Sou graduada em Gestão da Tecnologia da Informação e estou cursando MBA em Gerenciamento de Projetos em TI.</p>
+</div>
+</section>
+<section id="experiencias">
+<h2>Experiências em destaque</h2><p class="sub">O que foi feito em cada ambiente e com que escala.</p>
+<div class="grid">
+<div class="card case"><div class="chips"><span class="chip">Software</span><span class="chip">Mudanças</span></div><h3>Governança de mudanças na TOTVS</h3>
+<div class="nums"><div><b>600–800</b><span>RDMs por mês</span></div></div>
+<div class="flow"><i>RDM</i>→<i>Risco e impacto</i>→<i>CAB</i>→<i>Execução</i>→<i>Evidência</i></div>
+<p><strong>Desafio:</strong> manter controle e conformidade em um volume alto de mudanças por mês.</p>
+<p><strong>Entrega:</strong> governança do fluxo de GMUD, condução do CAB, indicadores e suporte a auditorias internas.</p></div>
+<div class="card case"><div class="chips"><span class="chip">Bancário</span><span class="chip">Missão crítica</span></div><h3>Command Center no Banco BV</h3>
+<div class="nums"><div><b>P1/P2</b><span>foco em alta severidade</span></div><div><b>24x7</b><span>operação</span></div></div>
+<p><strong>Desafio:</strong> sustentar serviços críticos, incluindo a torre de Fraudes, sem impacto ao negócio.</p>
+<p><strong>Entrega:</strong> governança do Command Center, condução de war rooms e padronização de procedimentos e KBs em Confluence, SharePoint e ServiceNow.</p></div>
+<div class="card case"><div class="chips"><span class="chip">Birô de crédito</span><span class="chip">Monitoramento</span></div><h3>Operação 24x7 na Boa Vista</h3>
+<div class="flow"><i>Evento</i>→<i>Incidente</i>→<i>Escalonamento</i>→<i>War room</i>→<i>Postmortem</i></div>
+<p><strong>Desafio:</strong> detectar e tratar falhas em rede, servidores, bancos de dados, aplicações e APIs a qualquer hora.</p>
+<p><strong>Entrega:</strong> gestão de eventos e incidentes com Datadog, Dynatrace, Zabbix, Grafana e PagerDuty, salas de crise e GMUDs emergenciais.</p></div>
+<div class="card case"><div class="chips"><span class="chip">Compliance</span><span class="chip">Acessos</span></div><h3>Governança de acessos</h3>
+<p><strong>Desafio:</strong> padronizar usuários, permissões e licenças de um cliente corporativo.</p>
+<p><strong>Entrega:</strong> padrões de acesso por função e perfil, controle de licenças Google Workspace e Office 365, documentação e relatórios de compliance.</p></div>
+</div>
+</section>
+<section class="principles">
+<h2>Como trabalho</h2><p class="sub">Princípios que levo para qualquer operação.</p>
+<div class="grid">
+<div class="card"><h3>Mudança governada</h3><p>Risco e impacto analisados, plano de retorno e aprovação formal antes de executar.</p></div>
+<div class="card"><h3>Incidente com dono</h3><p>Todo incidente crítico tem responsável, linha do tempo e comunicação de status do início ao encerramento.</p></div>
+<div class="card"><h3>Calma sob pressão</h3><p>Na sala de crise, comunicação clara e objetiva para TI, negócio e fornecedores decidirem rápido.</p></div>
+<div class="card"><h3>Conhecimento registrado</h3><p>Procedimentos e KBs que outro analista consegue seguir, para o processo não depender de uma pessoa.</p></div>
+</div>
+</section>
+<section class="stack">
+<h2>Ferramentas e credenciais</h2><p class="sub">O que uso no dia a dia.</p>
+<div class="grid">
+<div><h4>Processos e frameworks</h4><div class="tags"><span>ITIL 4</span><span>COBIT</span><span>GMUD / CAB</span><span>SLA · OLA · KPI</span><span>RCA e postmortem</span><span>Scrum</span><span>Lean Six Sigma</span></div></div>
+<div><h4>ITSM e documentação</h4><div class="tags"><span>ServiceNow</span><span>Confluence</span><span>SharePoint</span><span>Active Directory</span><span>Google Workspace</span><span>Office 365</span></div></div>
+<div><h4>Observabilidade</h4><div class="tags"><span>Dynatrace</span><span>Datadog</span><span>Zabbix</span><span>Grafana</span><span>PagerDuty</span></div></div>
+<div><h4>Formação e certificados</h4><div class="tags"><span>MBA em Gerenciamento de Projetos em TI (em curso)</span><span>Gestão da TI · Estácio</span><span>Lean Six Sigma Yellow Belt</span><span>Scrum Foundation (SFPC)</span><span>SC-900</span><span>AZ-900</span><span>Compliance e Proteção de Dados · PUCRS</span></div></div>
+</div>
+</section>
+<section id="trajetoria">
+<h2>Trajetória</h2><p class="sub">Do suporte à governança.</p>
+<ul class="timeline">
+<li><small>2026</small><b>Analista de Governança de TI</b> · TOTVS</li>
+<li><small>2025 – 2026</small><b>Analista de Governança de TI Pleno</b> · Spread Tecnologia, alocada no Banco BV</li>
+<li><small>2022 – 2025</small><b>Analista de TI Pleno</b> · Boa Vista</li>
+<li><small>2021 – 2022</small><b>Analista de Gestão de Acessos, Governança e Compliance</b> · Assistec Informática</li>
+<li><small>2016 – 2021</small><b>Analista de Suporte de TI e Ticket Manager</b> · Dexian</li>
+<li><small>2009 – 2015</small><b>Suporte técnico e Service Desk</b> · TCS, Logicalis, SONDA, Lan Designers e Capgemini</li>
+</ul>
+</section>
+<section id="contato" class="contact">
+<h2>Vamos conversar</h2><p class="sub">Disponível para oportunidades em Governança de TI, ITSM e gestão de incidentes. Presencial, híbrido ou remoto.</p>
+<div class="grid">
+<div class="card"><small>LINKEDIN</small><p><a href="https://www.linkedin.com/in/nara-campos-ti/" target="_blank" rel="noopener">nara-campos-ti</a></p></div>
+<div class="card"><small>E-MAIL</small><p><a href="mailto:ncamposouza@gmail.com">ncamposouza@gmail.com</a></p></div>
+<div class="card"><small>BASE</small><p>Osasco, SP · atende São Paulo e Barueri</p></div>
+</div>
+</section>
+</div>
+<footer>© 2026 Nara Campos</footer>
+</body>
+</html>

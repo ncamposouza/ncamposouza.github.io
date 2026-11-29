@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indicadores de ITSM que realmente importam · Nara Campos</title>
+<meta name="description" content="Painel cheio de números não é governança. Indicador bom é aquele que provoca uma decisão.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Indicadores de ITSM que realmente importam · Nara Campos">
+<meta property="og:description" content="Painel cheio de números não é governança. Indicador bom é aquele que provoca uma decisão.">
+<meta property="og:url" content="https://ncamposouza.github.io/artigos/indicadores-itsm-que-importam.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://ncamposouza.github.io/artigos/indicadores-itsm-que-importam.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sheet">
+<nav><a class="logo" href="../">N<span>/</span>C</a>
+<ul><li><a href="../#atuacao">Atuação</a></li><li><a href="../#experiencias">Experiências</a></li><li><a href="../#trajetoria">Trajetória</a></li><li><a href="./" aria-current="page">Artigos</a></li><li><a href="../#contato">Contato</a></li></ul></nav>
+<header class="head"><p class="kicker">Indicadores · SLA · OLA · KPI · Governança de TI</p><h1>Indicadores de ITSM que realmente importam</h1><p class="lead">Painel cheio de números não é governança. Indicador bom é aquele que provoca uma decisão.</p><div class="meta"><span>Nara Campos</span><span>29/11/2026</span><span>7 min de leitura</span></div></header>
+<article>
+<p>É comum encontrar dashboards de ITSM com dezenas de gráficos que ninguém consulta. Chamados abertos por dia, por fila, por categoria, por cor do ícone. Muito dado e pouca informação.</p>
+<p>Na governança, o indicador tem uma função simples: mostrar onde o processo está falhando para que alguém faça algo a respeito. Estes são os que eu considero essenciais em cada prática.</p>
+
+<h2>Gestão de incidentes</h2>
+<table>
+<tr><th>Indicador</th><th>O que revela</th></tr>
+<tr><td>MTTA (tempo médio de reconhecimento)</td><td>Se o monitoramento e o acionamento estão funcionando. MTTA alto em P1 é problema de escalonamento.</td></tr>
+<tr><td>MTTR (tempo médio de restabelecimento)</td><td>A eficiência da resposta. Vale olhar separado por prioridade.</td></tr>
+<tr><td>Volume de P1/P2 no período</td><td>A estabilidade do ambiente. Tendência importa mais que o número isolado.</td></tr>
+<tr><td>% de incidentes detectados pelo monitoramento</td><td>Se a TI descobre antes do cliente. Quanto maior, melhor.</td></tr>
+</table>
+
+<h2>Gestão de mudanças</h2>
+<table>
+<tr><th>Indicador</th><th>O que revela</th></tr>
+<tr><td>Taxa de mudanças com sucesso</td><td>A qualidade do planejamento e dos testes.</td></tr>
+<tr><td>% de mudanças que geraram incidente</td><td>Se a análise de risco e impacto está calibrada.</td></tr>
+<tr><td>% de mudanças emergenciais</td><td>Planejamento fraco ou ambiente instável. Precisa ser exceção.</td></tr>
+<tr><td>% de RDMs devolvidas na triagem</td><td>A maturidade dos times solicitantes no processo.</td></tr>
+</table>
+
+<h2>Gestão de problemas</h2>
+<table>
+<tr><th>Indicador</th><th>O que revela</th></tr>
+<tr><td>% de P1 com problema registrado</td><td>Se os incidentes críticos estão gerando aprendizado.</td></tr>
+<tr><td>Incidentes recorrentes</td><td>Se as correções definitivas estão realmente resolvendo.</td></tr>
+<tr><td>Ações de postmortem vencidas</td><td>Se o compromisso assumido depois da crise está sendo cumprido.</td></tr>
+</table>
+
+<h2>SLA, OLA e o cuidado com o "verde"</h2>
+<p>O <strong>SLA</strong> é o acordo com o cliente ou o negócio. Os <strong>OLAs</strong> são os acordos internos entre os times que, juntos, sustentam esse SLA. Quando o SLA estoura, é o OLA que mostra em qual etapa o tempo foi perdido.</p>
+<div class="callout"><p>Cuidado com o efeito melancia: verde por fora, vermelho por dentro. SLA 100% cumprido com usuários insatisfeitos significa que o indicador está medindo a coisa errada.</p></div>
+<p>Alguns sinais de que o indicador perdeu o sentido:</p>
+<ul>
+<li>Chamados sendo encerrados e reabertos para "zerar o relógio".</li>
+<li>Prioridade rebaixada para caber no prazo.</li>
+<li>Incidente de um serviço crítico tratado como vários chamados pequenos.</li>
+</ul>
+
+<h2>Como transformar número em ação</h2>
+<ol>
+<li><strong>Poucos indicadores por público:</strong> liderança, gestores de processo e times operacionais precisam de visões diferentes.</li>
+<li><strong>Meta e tendência juntas:</strong> o número do mês sem histórico não diz se está melhorando.</li>
+<li><strong>Dono para cada indicador:</strong> alguém responde quando ele sai da meta.</li>
+<li><strong>Rito de acompanhamento:</strong> uma reunião recorrente de governança em que desvios viram planos de ação com responsável e prazo.</li>
+</ol>
+
+<h2>Para fechar</h2>
+<p>Um bom conjunto de indicadores cabe em uma página e conta uma história: onde a operação está estável, onde está sofrendo e o que está sendo feito a respeito. Se o painel não provoca nenhuma conversa nem nenhuma decisão, ele está decorando a parede, não governando.</p>
+</article>
+<div class="author"><div class="av">NC</div><p><b>Nara Campos</b> · Analista de Governança de TI, com mais de 15 anos em TI. Atua com ITSM, gestão de mudanças, incidentes críticos P1/P2 e Command Center 24x7. <a href="https://www.linkedin.com/in/nara-campos-ti/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div class="pager"><span><a href="cab-que-funciona.html">← CAB que funciona: como avaliar risco e impacto sem travar a operação</a></span><span><a href="base-de-conhecimento-que-funciona.html">Base de conhecimento que o time usa: KBs, erros conhecidos e soluções de contorno →</a></span></div>
+</div>
+<footer>© 2026 Nara Campos · <a href="../">ncamposouza.github.io</a></footer>
+</body>
+</html>

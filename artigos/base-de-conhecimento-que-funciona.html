@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Base de conhecimento que o time usa: KBs, erros conhecidos e soluções de contorno · Nara Campos</title>
+<meta name="description" content="Processo que depende da memória de uma pessoa não é processo. Uma KB bem escrita é o que permite resolver às três da manhã sem acordar ninguém.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Base de conhecimento que o time usa: KBs, erros conhecidos e soluções de contorno · Nara Campos">
+<meta property="og:description" content="Processo que depende da memória de uma pessoa não é processo. Uma KB bem escrita é o que permite resolver às três da manhã sem acordar ninguém.">
+<meta property="og:url" content="https://ncamposouza.github.io/artigos/base-de-conhecimento-que-funciona.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://ncamposouza.github.io/artigos/base-de-conhecimento-que-funciona.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sheet">
+<nav><a class="logo" href="../">N<span>/</span>C</a>
+<ul><li><a href="../#atuacao">Atuação</a></li><li><a href="../#experiencias">Experiências</a></li><li><a href="../#trajetoria">Trajetória</a></li><li><a href="./" aria-current="page">Artigos</a></li><li><a href="../#contato">Contato</a></li></ul></nav>
+<header class="head"><p class="kicker">Gestão de conhecimento · KB · Service Desk</p><h1>Base de conhecimento que o time usa: KBs, erros conhecidos e soluções de contorno</h1><p class="lead">Processo que depende da memória de uma pessoa não é processo. Uma KB bem escrita é o que permite resolver às três da manhã sem acordar ninguém.</p><div class="meta"><span>Nara Campos</span><span>29/11/2026</span><span>6 min de leitura</span></div></header>
+<article>
+<p>Toda operação tem aquela pessoa que "sabe como resolver". Enquanto ela está de plantão, tudo flui. Quando sai de férias, muda de área ou vai embora, o mesmo incidente que levava 10 minutos passa a levar duas horas.</p>
+<p>Gestão de conhecimento é o que tira o processo da cabeça das pessoas e coloca no lugar onde o time inteiro consegue usar. Na prática, isso se materializa em KBs: artigos da base de conhecimento em ferramentas como ServiceNow, Confluence ou SharePoint.</p>
+
+<h2>Por que a maioria das KBs não é usada</h2>
+<ul>
+<li><strong>Escritas para quem já sabe:</strong> pulam passos "óbvios" que não são óbvios para quem chegou ontem.</li>
+<li><strong>Desatualizadas:</strong> a tela mudou, o servidor foi migrado, o contato saiu da empresa.</li>
+<li><strong>Difíceis de achar:</strong> título genérico, sem o sintoma que o analista vai pesquisar.</li>
+<li><strong>Longas demais:</strong> contexto histórico onde deveria haver passo a passo.</li>
+</ul>
+
+<h2>Estrutura de uma KB que funciona</h2>
+<table>
+<tr><th>Seção</th><th>Conteúdo</th></tr>
+<tr><td>Título</td><td>O sintoma como o usuário ou o alerta descreve. Ex.: "Erro 503 no portal de consulta após login".</td></tr>
+<tr><td>Escopo</td><td>Serviço, ambiente e quando o procedimento se aplica (e quando não se aplica).</td></tr>
+<tr><td>Diagnóstico</td><td>Como confirmar que é este caso: o que verificar e onde.</td></tr>
+<tr><td>Solução</td><td>Passos numerados, um por linha, com o resultado esperado de cada um.</td></tr>
+<tr><td>Escalonamento</td><td>Se não resolver: qual fila ou time acionar, com quais informações.</td></tr>
+<tr><td>Controle</td><td>Responsável pelo conteúdo, data da última revisão e serviço relacionado.</td></tr>
+</table>
+<div class="callout"><p>Teste simples: um analista que nunca viu esse problema consegue seguir a KB sozinho, de madrugada, sem ligar para ninguém? Se não consegue, ela ainda não está pronta.</p></div>
+
+<h2>Erro conhecido e solução de contorno</h2>
+<p>No ITIL, quando a Gestão de Problemas identifica a causa de uma falha mas a correção definitiva ainda não foi aplicada, ela registra um <strong>erro conhecido</strong>. Junto com ele vai a <strong>solução de contorno</strong>: o que fazer para restabelecer o serviço enquanto a correção não chega.</p>
+<div class="flow"><i>Incidente</i>→<i>Problema</i>→<i>Erro conhecido</i>→<i>KB de contorno</i>→<i>Correção via GMUD</i>→<i>KB revisada</i></div>
+<p>Esse é um dos maiores ganhos da integração entre as práticas: o próximo incidente com o mesmo sintoma é resolvido pela KB em minutos, sem war room, enquanto o problema segue seu curso até a correção definitiva.</p>
+<p>E quando a correção entra em produção, a KB precisa ser revisada ou arquivada. Contorno de um erro que já não existe confunde mais do que ajuda.</p>
+
+<h2>Mantendo a base viva</h2>
+<ul>
+<li><strong>KB como entrega:</strong> o incidente ou o problema não fecha sem a KB criada ou atualizada quando aplicável.</li>
+<li><strong>Revisão periódica:</strong> cada artigo com dono e prazo de revisão.</li>
+<li><strong>Feedback de uso:</strong> o analista sinaliza quando a KB não funcionou e o dono ajusta.</li>
+<li><strong>Indicadores:</strong> % de chamados resolvidos com KB no primeiro nível e artigos vencidos de revisão.</li>
+</ul>
+
+<h2>Para fechar</h2>
+<p>Uma base de conhecimento bem cuidada reduz tempo de atendimento, diminui escalonamentos desnecessários e acelera a integração de quem chega ao time. Acima de tudo, ela faz o conhecimento ficar com a organização, e não só com as pessoas que passaram por ela.</p>
+</article>
+<div class="author"><div class="av">NC</div><p><b>Nara Campos</b> · Analista de Governança de TI, com mais de 15 anos em TI. Atua com ITSM, gestão de mudanças, incidentes críticos P1/P2 e Command Center 24x7. <a href="https://www.linkedin.com/in/nara-campos-ti/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div class="pager"><span><a href="indicadores-itsm-que-importam.html">← Indicadores de ITSM que realmente importam</a></span><span><a href="./">Todos os artigos →</a></span></div>
+</div>
+<footer>© 2026 Nara Campos · <a href="../">ncamposouza.github.io</a></footer>
+</body>
+</html>

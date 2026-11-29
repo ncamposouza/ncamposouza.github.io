@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Postmortem sem culpados: como transformar um P1 em melhoria real · Nara Campos</title>
+<meta name="description" content="O serviço voltou, a sala foi encerrada. Agora começa a parte que impede o mesmo incidente de acontecer de novo.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Postmortem sem culpados: como transformar um P1 em melhoria real · Nara Campos">
+<meta property="og:description" content="O serviço voltou, a sala foi encerrada. Agora começa a parte que impede o mesmo incidente de acontecer de novo.">
+<meta property="og:url" content="https://ncamposouza.github.io/artigos/postmortem-sem-culpados.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://ncamposouza.github.io/artigos/postmortem-sem-culpados.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sheet">
+<nav><a class="logo" href="../">N<span>/</span>C</a>
+<ul><li><a href="../#atuacao">Atuação</a></li><li><a href="../#experiencias">Experiências</a></li><li><a href="../#trajetoria">Trajetória</a></li><li><a href="./" aria-current="page">Artigos</a></li><li><a href="../#contato">Contato</a></li></ul></nav>
+<header class="head"><p class="kicker">Gestão de problemas · Postmortem · RCA</p><h1>Postmortem sem culpados: como transformar um P1 em melhoria real</h1><p class="lead">O serviço voltou, a sala foi encerrada. Agora começa a parte que impede o mesmo incidente de acontecer de novo.</p><div class="meta"><span>Nara Campos</span><span>29/11/2026</span><span>6 min de leitura</span></div></header>
+<article>
+<p>Existe um momento perigoso logo depois de um incidente crítico: o alívio. O serviço voltou, o negócio parou de ligar e todo mundo quer seguir em frente. É exatamente aí que muitas organizações perdem a melhor oportunidade de aprendizado que um P1 oferece.</p>
+<p>O postmortem é o documento e a reunião que transformam a crise em conhecimento. E ele só funciona se for <strong>blameless</strong>, ou seja, sem caça às bruxas.</p>
+
+<h2>Por que sem culpados?</h2>
+<p>Se o resultado de um postmortem for "fulano errou", a próxima vez que alguém errar vai esconder. E a organização perde a informação de que mais precisa.</p>
+<div class="callout"><p>A pergunta não é <strong>quem</strong> errou, e sim <strong>o que permitiu</strong> que o erro chegasse à produção e por que demorou para ser percebido.</p></div>
+<p>Pessoas erram. Processos, controles e ferramentas existem justamente para que um erro individual não vire um incidente crítico. Quando vira, a falha é do sistema como um todo.</p>
+
+<h2>O que um bom postmortem contém</h2>
+<ol>
+<li><strong>Resumo:</strong> o que aconteceu, em linguagem que o negócio entende.</li>
+<li><strong>Impacto:</strong> serviços afetados, duração, clientes ou áreas impactadas.</li>
+<li><strong>Linha do tempo:</strong> detecção, acionamentos, hipóteses, decisões, contorno e normalização, tudo com horário. Ela vem do registro feito na war room.</li>
+<li><strong>Causa raiz e fatores contribuintes:</strong> quase nunca existe uma causa única.</li>
+<li><strong>O que funcionou:</strong> sim, isso também entra. O que deu certo precisa ser preservado.</li>
+<li><strong>Ações:</strong> cada uma com responsável e prazo.</li>
+</ol>
+
+<h2>Chegando à causa raiz</h2>
+<p>Os "5 porquês" continuam sendo uma ferramenta simples e eficaz, desde que você não pare no primeiro porquê confortável.</p>
+<div class="flow"><i>API fora</i>→<i>Banco sem conexões</i>→<i>Pool esgotado</i>→<i>Mudança alterou o limite</i>→<i>Teste não cobria carga</i></div>
+<p>Parar em "o pool esgotou" leva a aumentar o pool. Ir até o fim leva a revisar o critério de testes da mudança, que é o que evita a próxima ocorrência em outro serviço.</p>
+<p>Para incidentes com várias causas, o diagrama de Ishikawa (espinha de peixe) ajuda a organizar fatores de pessoas, processos, tecnologia e fornecedores.</p>
+
+<h2>Do postmortem à Gestão de Problemas</h2>
+<p>O postmortem não termina na reunião. No ITIL, o caminho continua:</p>
+<div class="flow"><i>Incidente P1</i>→<i>Registro do problema</i>→<i>Causa raiz</i>→<i>Erro conhecido</i>→<i>Correção via GMUD</i>→<i>Encerramento</i></div>
+<ul>
+<li>Enquanto a correção definitiva não chega, o <strong>erro conhecido</strong> fica registrado com a solução de contorno em KB.</li>
+<li>A <strong>correção definitiva</strong> entra como mudança, com análise de risco e impacto e aprovação no CAB.</li>
+<li>O problema só é <strong>encerrado</strong> quando a correção está em produção e foi verificada.</li>
+</ul>
+
+<h2>Ações que não morrem na planilha</h2>
+<p>O ponto fraco da maioria dos postmortems é o acompanhamento. Algumas práticas que ajudam:</p>
+<ul>
+<li>Ações específicas e verificáveis. "Melhorar o monitoramento" não é ação; "criar alerta de uso do pool acima de 80%" é.</li>
+<li>Um responsável por ação, não um time.</li>
+<li>Revisão do backlog de problemas e ações em reunião recorrente de governança.</li>
+<li>Indicador de ações vencidas visível para a liderança.</li>
+</ul>
+
+<h2>Para fechar</h2>
+<p>Um incidente crítico sempre custa caro. O postmortem é a forma de pelo menos receber algo de volta por esse custo. Feito sem culpados, com linha do tempo confiável e ações acompanhadas até o fim, ele transforma cada P1 em um controle a mais e em uma madrugada a menos na sala de crise.</p>
+</article>
+<div class="author"><div class="av">NC</div><p><b>Nara Campos</b> · Analista de Governança de TI, com mais de 15 anos em TI. Atua com ITSM, gestão de mudanças, incidentes críticos P1/P2 e Command Center 24x7. <a href="https://www.linkedin.com/in/nara-campos-ti/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div class="pager"><span><a href="war-room-primeiros-30-minutos.html">← War room de incidente P1: o que fazer nos primeiros 30 minutos</a></span><span><a href="cab-que-funciona.html">CAB que funciona: como avaliar risco e impacto sem travar a operação →</a></span></div>
+</div>
+<footer>© 2026 Nara Campos · <a href="../">ncamposouza.github.io</a></footer>
+</body>
+</html>

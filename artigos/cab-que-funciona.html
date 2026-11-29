@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAB que funciona: como avaliar risco e impacto sem travar a operação · Nara Campos</title>
+<meta name="description" content="O comitê de mudanças não existe para dizer não. Existe para que a mudança certa entre em produção do jeito certo.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CAB que funciona: como avaliar risco e impacto sem travar a operação · Nara Campos">
+<meta property="og:description" content="O comitê de mudanças não existe para dizer não. Existe para que a mudança certa entre em produção do jeito certo.">
+<meta property="og:url" content="https://ncamposouza.github.io/artigos/cab-que-funciona.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://ncamposouza.github.io/artigos/cab-que-funciona.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sheet">
+<nav><a class="logo" href="../">N<span>/</span>C</a>
+<ul><li><a href="../#atuacao">Atuação</a></li><li><a href="../#experiencias">Experiências</a></li><li><a href="../#trajetoria">Trajetória</a></li><li><a href="./" aria-current="page">Artigos</a></li><li><a href="../#contato">Contato</a></li></ul></nav>
+<header class="head"><p class="kicker">Gestão de mudanças · CAB · GMUD</p><h1>CAB que funciona: como avaliar risco e impacto sem travar a operação</h1><p class="lead">O comitê de mudanças não existe para dizer não. Existe para que a mudança certa entre em produção do jeito certo.</p><div class="meta"><span>Nara Campos</span><span>29/11/2026</span><span>6 min de leitura</span></div></header>
+<article>
+<p>Em muitas empresas o CAB (Change Advisory Board) tem fama de burocracia: uma reunião longa, com dezenas de RDMs lidas em voz alta, em que ninguém tem tempo de analisar nada de verdade. O resultado é o pior dos dois mundos: a operação sente o atraso e o risco continua passando.</p>
+<p>Governando um volume de 600 a 800 RDMs por mês, aprendi que um CAB eficiente depende muito mais do que acontece <strong>antes</strong> da reunião do que da reunião em si.</p>
+
+<h2>1. Nem toda mudança precisa ir ao CAB</h2>
+<p>O ITIL 4 trata isso de forma clara com três tipos de mudança:</p>
+<table>
+<tr><th>Tipo</th><th>Característica</th><th>Aprovação</th></tr>
+<tr><td>Padrão</td><td>Baixo risco, repetível, procedimento conhecido</td><td>Pré-aprovada por modelo</td></tr>
+<tr><td>Normal</td><td>Precisa de avaliação de risco e impacto</td><td>Autoridade de mudança / CAB</td></tr>
+<tr><td>Emergencial</td><td>Correção urgente, geralmente ligada a incidente</td><td>Fluxo expresso, com registro</td></tr>
+</table>
+<p>Quanto mais mudanças recorrentes viram <strong>padrão</strong>, mais tempo o CAB tem para o que realmente merece discussão.</p>
+
+<h2>2. A triagem é onde a governança acontece</h2>
+<p>Antes de qualquer RDM chegar à pauta, a validação precisa conferir:</p>
+<ul>
+<li>Descrição clara do que muda e por quê.</li>
+<li>Itens de configuração e serviços afetados.</li>
+<li>Janela proposta e conflito com outras mudanças ou períodos críticos do negócio.</li>
+<li>Plano de implementação, <strong>plano de retorno</strong> testado e critério de sucesso.</li>
+<li>Aprovação técnica e do dono do serviço.</li>
+</ul>
+<p>RDM incompleta volta para o solicitante antes da reunião. Isso educa os times e libera o comitê.</p>
+
+<h2>3. Risco e impacto com critério, não com intuição</h2>
+<p>Uma matriz simples já reduz muito a subjetividade:</p>
+<ul>
+<li><strong>Impacto:</strong> quantos usuários ou serviços seriam afetados se a mudança falhar? É serviço crítico de negócio?</li>
+<li><strong>Probabilidade de falha:</strong> é a primeira vez? Já falhou antes? O ambiente de teste representa produção?</li>
+<li><strong>Capacidade de retorno:</strong> o rollback é rápido e testado, ou é irreversível?</li>
+</ul>
+<div class="callout"><p>Mudança sem plano de retorno viável não é mudança de risco baixo, mesmo que pareça simples.</p></div>
+
+<h2>4. A reunião em si</h2>
+<p>Com a triagem bem feita, o CAB foca em poucos itens:</p>
+<ul>
+<li>Mudanças de alto risco ou alto impacto.</li>
+<li>Conflitos de janela e dependências entre times.</li>
+<li>Mudanças que falharam recentemente e voltam para nova tentativa.</li>
+<li>Revisão rápida das emergenciais executadas desde o último comitê.</li>
+</ul>
+<p>Decisão, condição e responsável ficam registrados na própria RDM. Isso é o que vai sustentar uma auditoria depois.</p>
+
+<h2>5. Fechar o ciclo com evidência</h2>
+<div class="flow"><i>RDM</i>→<i>Risco e impacto</i>→<i>CAB</i>→<i>Execução</i>→<i>Evidência</i>→<i>Revisão</i></div>
+<p>Mudança executada sem evidência é mudança que ninguém consegue provar que deu certo. E mudanças que geraram incidente precisam voltar para revisão: é esse retorno que calibra a análise de risco das próximas.</p>
+
+<h2>Para fechar</h2>
+<p>Um CAB que funciona é rápido no que é simples e rigoroso no que é arriscado. Ele protege a produção sem virar gargalo, e o sinal disso aparece nos números: menos mudanças gerando incidente, menos emergenciais e mais confiança do negócio para mudar.</p>
+</article>
+<div class="author"><div class="av">NC</div><p><b>Nara Campos</b> · Analista de Governança de TI, com mais de 15 anos em TI. Atua com ITSM, gestão de mudanças, incidentes críticos P1/P2 e Command Center 24x7. <a href="https://www.linkedin.com/in/nara-campos-ti/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div class="pager"><span><a href="postmortem-sem-culpados.html">← Postmortem sem culpados: como transformar um P1 em melhoria real</a></span><span><a href="indicadores-itsm-que-importam.html">Indicadores de ITSM que realmente importam →</a></span></div>
+</div>
+<footer>© 2026 Nara Campos · <a href="../">ncamposouza.github.io</a></footer>
+</body>
+</html>

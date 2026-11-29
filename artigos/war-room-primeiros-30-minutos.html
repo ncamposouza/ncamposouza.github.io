@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>War room de incidente P1: o que fazer nos primeiros 30 minutos · Nara Campos</title>
+<meta name="description" content="Quando um serviço crítico para, a diferença entre uma crise de uma hora e uma de cinco costuma estar no que acontece logo no começo.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="War room de incidente P1: o que fazer nos primeiros 30 minutos · Nara Campos">
+<meta property="og:description" content="Quando um serviço crítico para, a diferença entre uma crise de uma hora e uma de cinco costuma estar no que acontece logo no começo.">
+<meta property="og:url" content="https://ncamposouza.github.io/artigos/war-room-primeiros-30-minutos.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://ncamposouza.github.io/artigos/war-room-primeiros-30-minutos.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sheet">
+<nav><a class="logo" href="../">N<span>/</span>C</a>
+<ul><li><a href="../#atuacao">Atuação</a></li><li><a href="../#experiencias">Experiências</a></li><li><a href="../#trajetoria">Trajetória</a></li><li><a href="./" aria-current="page">Artigos</a></li><li><a href="../#contato">Contato</a></li></ul></nav>
+<header class="head"><p class="kicker">Incidentes críticos · War room · ITIL 4</p><h1>War room de incidente P1: o que fazer nos primeiros 30 minutos</h1><p class="lead">Quando um serviço crítico para, a diferença entre uma crise de uma hora e uma de cinco costuma estar no que acontece logo no começo.</p><div class="meta"><span>Nara Campos</span><span>29/11/2026</span><span>6 min de leitura</span></div></header>
+<article>
+<p>Quem já conduziu sala de crise sabe: nos primeiros minutos de um P1 todo mundo quer ajudar ao mesmo tempo. Chegam mensagens no chat, ligações do negócio, alertas disparando e cinco pessoas testando hipóteses diferentes sem combinar nada. A energia é alta, mas a direção é nenhuma.</p>
+<p>O papel de quem coordena a war room não é resolver o problema técnico. É criar as condições para que as pessoas certas resolvam rápido, enquanto o resto da empresa sabe o que está acontecendo. Na minha experiência em Command Center 24x7, em banco e birô de crédito, esses primeiros 30 minutos seguem quase sempre a mesma sequência.</p>
+
+<h2>Minutos 0 a 5: confirmar e classificar</h2>
+<p>Antes de convocar meio mundo, confirme que o impacto é real e entenda o tamanho dele.</p>
+<ul>
+<li><strong>O que parou?</strong> Serviço de negócio, não componente técnico. "Clientes não conseguem consultar o score" diz mais do que "API com timeout".</li>
+<li><strong>Quem está afetado?</strong> Todos os clientes, um canal, uma região, um parceiro?</li>
+<li><strong>Desde quando?</strong> O horário de início vai ser a primeira linha da linha do tempo e vai importar no postmortem.</li>
+<li><strong>Prioridade:</strong> impacto × urgência. Se é P1, declare P1. Rebaixar depois é fácil; subir tarde custa caro.</li>
+</ul>
+
+<h2>Minutos 5 a 10: abrir a sala com papéis definidos</h2>
+<p>Uma war room sem papéis vira reunião. Os mínimos que eu defino logo na abertura:</p>
+<table>
+<tr><th>Papel</th><th>Responsabilidade</th></tr>
+<tr><td>Coordenador(a) do incidente</td><td>Conduz a sala, decide prioridades, controla o tempo e as ações.</td></tr>
+<tr><td>Resolvedores técnicos</td><td>Times N2/N3 e fornecedores acionados pela matriz de escalonamento.</td></tr>
+<tr><td>Escriba</td><td>Registra a linha do tempo: o que foi visto, testado e decidido, com horário.</td></tr>
+<tr><td>Comunicação</td><td>Atualiza negócio, liderança e atendimento em intervalos fixos.</td></tr>
+</table>
+<p>Em incidentes menores, uma pessoa acumula papéis. O importante é que cada função tenha dono e que todos na sala saibam quem é.</p>
+
+<h2>Minutos 10 a 20: estabilizar antes de explicar</h2>
+<div class="callout"><p><strong>Restabelecer o serviço vem antes de entender a causa.</strong> A causa raiz é trabalho da Gestão de Problemas. Na war room, a pergunta é: o que devolve o serviço mais rápido com o menor risco?</p></div>
+<p>Algumas perguntas que destravam a sala:</p>
+<ul>
+<li>Houve alguma mudança recente nesse serviço ou em algo de que ele depende? (O calendário de GMUD é o primeiro lugar para olhar.)</li>
+<li>Existe solução de contorno documentada em KB para esse sintoma?</li>
+<li>Dá para fazer rollback, failover ou desviar o tráfego?</li>
+<li>O que os painéis de observabilidade mostram de diferente em relação ao comportamento normal?</li>
+</ul>
+<p>Se a correção exigir alterar produção, ela entra como GMUD emergencial, com aprovação registrada. Pressa não dispensa rastreabilidade.</p>
+
+<h2>Minutos 20 a 30: o primeiro comunicado</h2>
+<p>O primeiro comunicado de status precisa sair cedo, mesmo sem a causa. Silêncio gera mais ligações e mais pressão sobre a sala do que uma mensagem honesta dizendo o que já se sabe.</p>
+<p>Um modelo simples que funciona:</p>
+<div class="flow"><i>Impacto</i>→<i>Início</i>→<i>Times atuando</i>→<i>Próximo passo</i>→<i>Próxima atualização</i></div>
+<p>E combine a cadência: a cada 30 minutos, por exemplo, mesmo que a atualização seja "sem novidade, seguimos investigando X". Depois vêm os comunicados de contingência, correção e encerramento.</p>
+
+<h2>Os erros mais comuns</h2>
+<ul>
+<li><strong>Todos falando com todos:</strong> conversa técnica paralela no chat que a coordenação não acompanha.</li>
+<li><strong>Linha do tempo reconstruída de memória:</strong> se ninguém registrou na hora, o postmortem vira opinião.</li>
+<li><strong>Encerrar sem validar com o negócio:</strong> o alerta voltou ao verde, mas o cliente ainda não consegue usar o serviço.</li>
+<li><strong>Esquecer o depois:</strong> todo P1 encerrado deveria gerar um registro de problema.</li>
+</ul>
+
+<h2>Para fechar</h2>
+<p>War room bem conduzida não depende de heroísmo. Depende de processo combinado antes da crise: matriz de escalonamento atualizada, papéis conhecidos, modelos de comunicado prontos e KBs que alguém consegue seguir às três da manhã. Quando isso existe, a sala se organiza sozinha nos primeiros minutos, e todo mundo consegue focar no que importa: devolver o serviço.</p>
+</article>
+<div class="author"><div class="av">NC</div><p><b>Nara Campos</b> · Analista de Governança de TI, com mais de 15 anos em TI. Atua com ITSM, gestão de mudanças, incidentes críticos P1/P2 e Command Center 24x7. <a href="https://www.linkedin.com/in/nara-campos-ti/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div class="pager"><span><a href="./">← Todos os artigos</a></span><span><a href="postmortem-sem-culpados.html">Postmortem sem culpados: como transformar um P1 em melhoria real →</a></span></div>
+</div>
+<footer>© 2026 Nara Campos · <a href="../">ncamposouza.github.io</a></footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+:root{--page:#e6ebf2;--card:#f7f9fc;--panel:#eaf2fb;--fg:#14213d;--muted:#46536b;--line:#d5dde8;--accent:#1565c0;--accent-soft:#dbeafe;--mark:#00a6d6;--ink:#0b2545;--on-ink:#eaf2fb;--shadow:0 1px 2px rgba(11,37,69,.06),0 12px 40px rgba(11,37,69,.10);--display:"Archivo","Arial Narrow",system-ui,sans-serif;--body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--fg);font:18px/1.7 var(--body)}
+a{color:var(--accent)}
+.sheet{background:var(--card);border-radius:22px;box-shadow:var(--shadow);margin:20px auto;max-width:1120px;overflow:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 32px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.logo{font:800 20px var(--display);color:var(--ink);text-decoration:none;letter-spacing:.5px}.logo span{color:var(--mark)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}nav ul a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px}nav ul a:hover,nav ul a[aria-current]{color:var(--accent)}
+.head{padding:48px 32px 40px;background:var(--ink);color:var(--on-ink)}
+.head .kicker{font:500 13px var(--mono);letter-spacing:2px;text-transform:uppercase;color:#7dd3fc;margin:0 0 14px}
+.head h1{font:800 clamp(32px,5vw,52px)/1.08 var(--display);margin:0 0 14px;color:#fff;max-width:20em}
+.head .lead{font-size:20px;color:#b8c7dc;max-width:38em;margin:0}
+.meta{font:500 12px var(--mono);letter-spacing:1px;text-transform:uppercase;color:#b8c7dc;margin-top:22px;display:flex;gap:18px;flex-wrap:wrap}
+.list{padding:40px 32px 56px;display:grid;gap:18px}
+.item{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+.item:hover{border-color:var(--accent);transform:translateY(-2px)}
+.item .num{font:500 13px var(--mono);color:var(--mark)}
+.item h2{font:800 24px/1.2 var(--display);margin:6px 0 8px;color:var(--ink)}
+.item p{margin:0;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.chip{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:1px;background:var(--accent-soft);color:var(--accent);padding:3px 8px;border-radius:5px}
+article{max-width:740px;margin:0 auto;padding:48px 24px 24px}
+article h2{font:800 28px/1.2 var(--display);color:var(--ink);margin:42px 0 12px}
+article h3{font:700 20px var(--display);color:var(--ink);margin:28px 0 8px}
+article p,article li{color:#25324d}
+article ul,article ol{padding-left:22px}article li{margin-bottom:8px}
+article strong{color:var(--ink)}
+.callout{background:var(--panel);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 20px;margin:26px 0}
+.callout p{margin:0}
+.flow{font:500 12px var(--mono);color:var(--muted);margin:18px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.flow i{font-style:normal;background:var(--panel);padding:4px 9px;border-radius:5px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:16px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:1px;color:var(--muted);background:var(--panel)}
+.author{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);margin:48px auto 0;max-width:740px;padding:28px 24px 8px}
+.author .av{flex:none;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#0b2545,#1565c0);color:#fff;display:grid;place-items:center;font:800 20px var(--display)}
+.author p{margin:0;color:var(--muted);font-size:16px}.author b{color:var(--ink)}
+.pager{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:740px;margin:0 auto;padding:24px 24px 56px}
+.pager a{font-weight:600;text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:18px}
+@media (max-width:760px){nav{padding:18px 20px}.head{padding:36px 20px 32px}.list{padding:28px 20px 40px}article{padding:36px 20px 16px}}
